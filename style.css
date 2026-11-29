@@ -307,6 +307,11 @@ a {
   background-size: 50%;
 }
 
+.work-thumb-copub {
+  background-image: url("images/CoPubLib2.png");
+  background-size: contain;
+}
+
 .work-thumb-2 {
   background-image: url("images/work2.png");
   background-size: 80%;
